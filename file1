@@ -1,0 +1,14 @@
+version 1
+testing git patches
+
+the text under this should be changed:
+     Mauris lacus leo, vehicula at purus non, viverra iaculis sem. Nulla justo enim, pretium eu justo sed, tincidunt pretium tortor. Maecenas lacinia tempus risus eget laoreet. Integer vulputate gravida arcu, et ornare risus blandit sit amet. Phasellus pellentesque rutrum congue. Maecenas sit amet aliquam libero. Vestibulum at felis a dolor dapibus sagittis. Phasellus blandit tempus erat.
+
+the text under this should be deleted:
+    wwwwwwwww
+    wwwwwwwww
+
+and this should be unchanged:
+    55555
+    55555
+    55555
